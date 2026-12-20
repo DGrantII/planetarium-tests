@@ -307,7 +307,7 @@ public class PlanetAPITests {
         given().cookie("JSESSIONID", sessionCookie)
         // Sending request
         .when().delete(url)
-        // Validating response is successful
+        // Validating response is not successful
         .then().statusCode(401);
     }
 }
