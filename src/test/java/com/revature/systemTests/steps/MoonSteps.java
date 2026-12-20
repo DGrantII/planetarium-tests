@@ -1,9 +1,12 @@
 package com.revature.systemTests.steps;
 
 import static com.revature.systemTests.hooks.Hooks.*;
+import static org.junit.jupiter.api.Assertions.fail;
 
 import com.revature.systemTests.pom.Home;
 import io.cucumber.java.en.When;
+
+import java.net.URISyntaxException;
 
 public class MoonSteps {
     Home home = pages.getHomePage();
@@ -33,9 +36,13 @@ public class MoonSteps {
 
     @When("User submits moon {string} with image {string}")
     public void enterPlanetWithImage(String name, String path) {
-        home.selectOption("moon");
-        home.enterMoonInfo(name, "1", path);
-        home.submitForm();
+        try {
+            home.selectOption("moon");
+            home.enterMoonInfo(name, "1", path);
+            home.submitForm();
+        } catch (URISyntaxException e) {
+            fail("Test Error: " + e.getMessage());
+        }
     }
 
 

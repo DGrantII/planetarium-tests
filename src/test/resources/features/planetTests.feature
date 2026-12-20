@@ -43,9 +43,9 @@ Feature: Planet requirements in the browser
     Then "<name>" should be "<result>"
     Examples:
       | name       | path | result  |
-      | JPG Planet | C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\JPG-Planet.jpg | valid |
-      | PNG Planet | C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\PNG-Planet.png | valid |
-      | GIF Planet | C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\GIF-Planet.gif | invalid |
+      | JPG Planet | /images/JPG-Planet.jpg | valid |
+      | PNG Planet | /images/PNG-Planet.png | valid |
+      | GIF Planet | /images/GIF-Planet.gif | invalid |
 
   Scenario Outline: Validating planet deletion
     Given User logs in using credentials: "Batman", "Iamthenight1939"

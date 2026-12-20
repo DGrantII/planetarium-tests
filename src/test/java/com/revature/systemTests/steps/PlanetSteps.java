@@ -7,6 +7,8 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
+import java.net.URISyntaxException;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 public class PlanetSteps {
@@ -27,9 +29,13 @@ public class PlanetSteps {
 
     @When("User submits planet {string} with image {string}")
     public void enterPlanetWithImage(String name, String path) {
-        home.selectOption("planet");
-        home.enterPlanetInfo(name, path);
-        home.submitForm();
+        try {
+            home.selectOption("planet");
+            home.enterPlanetInfo(name, path);
+            home.submitForm();
+        } catch (URISyntaxException e) {
+            fail("Test Error: " + e.getMessage());
+        }
     }
 
     @Then("{string} should be {string}")

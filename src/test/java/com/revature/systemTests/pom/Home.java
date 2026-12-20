@@ -7,8 +7,12 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import java.net.URISyntaxException;
+import java.net.URL;
+import java.nio.file.Paths;
 import java.time.Duration;
 import java.util.List;
+import java.util.Objects;
 
 public class Home {
     // Initializing objects
@@ -87,9 +91,12 @@ public class Home {
      * Method to enter the info for moon creation
      * @param name the name of the moon
      * @param planetId the ID of the planet the moon is associated with
-     * @param imagePath the ABSOLUTE path to the image file to use
+     * @param image the RELATIVE path to the image file to use. Relative to test resources directory
      */
-    public void enterMoonInfo(String name, String planetId, String imagePath) {
+    public void enterMoonInfo(String name, String planetId, String image) throws URISyntaxException {
+        URL resource = getClass().getResource(image);
+        String imagePath = Paths.get(Objects.requireNonNull(resource).toURI()).toString();
+
         createNameButton = driver.findElement(By.id("moonNameInput"));
         planetIdInput = driver.findElement(By.id("orbitedPlanetInput"));
         imageFileInput = driver.findElement(By.id("moonImageInput"));
@@ -113,9 +120,12 @@ public class Home {
     /**
      * Method to enter the info for planet creation
      * @param name the name of the planet
-     * @param imagePath the ABSOLUTE path to the image file to use
+     * @param image the RELATIVE path to the image file to use. Relative to test resources directory
      */
-    public void enterPlanetInfo(String name, String imagePath) {
+    public void enterPlanetInfo(String name, String image) throws URISyntaxException {
+        URL resource = getClass().getResource(image);
+        String imagePath = Paths.get(Objects.requireNonNull(resource).toURI()).toString();
+
         createNameButton = driver.findElement(By.id("planetNameInput"));
         imageFileInput = driver.findElement(By.id("planetImageInput"));
         createNameButton.sendKeys(name);
