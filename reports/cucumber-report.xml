@@ -1,116 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Cucumber" time="101.397" tests="66" skipped="0" failures="5" errors="0" timestamp="2026-12-12T16:47:10.394163200Z">
-<testcase classname="Moon requirements in the browser" name="#1.1" time="2.654">
+<testsuite name="Cucumber" time="98.5" tests="66" skipped="0" failures="6" errors="0" timestamp="2026-12-20T23:32:23.851474700Z">
+<testcase classname="Moon requirements in the browser" name="#1.1" time="2.524">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "M"..................................................passed
 Then "M" should be "valid"..................................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.2" time="2.564">
+<testcase classname="Moon requirements in the browser" name="#1.2" time="2.381">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Moon0000000000000000000000000"......................passed
 Then "Moon0000000000000000000000000" should be "valid"......................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.3" time="1.11">
+<testcase classname="Moon requirements in the browser" name="#1.3" time="1.075">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon ""...................................................passed
 Then "" should be "invalid".................................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.4" time="1.163">
+<testcase classname="Moon requirements in the browser" name="#1.4" time="1.063">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Moon000000000000000000000000000"....................passed
 Then "Moon000000000000000000000000000" should be "invalid"..................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.5" time="2.191">
+<testcase classname="Moon requirements in the browser" name="#1.5" time="2.105">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Moon-_ 2"...........................................passed
 Then "Moon-_ 2" should be "valid"...........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.6" time="1.521">
+<testcase classname="Moon requirements in the browser" name="#1.6" time="1.254">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Moon-_ 2%"..........................................passed
 Then "Moon-_ 2%" should be "invalid"........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.7" time="1.978">
+<testcase classname="Moon requirements in the browser" name="#1.7" time="1.775">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Luna"...............................................passed
 Then "Luna" should be "invalid".............................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.8" time="1.937">
+<testcase classname="Moon requirements in the browser" name="#1.8" time="1.705">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Titan"..............................................passed
 Then "Titan" should be "invalid"............................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="#1.9" time="1.613">
+<testcase classname="Moon requirements in the browser" name="#1.9" time="1.654">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Moon-_ 2"...........................................passed
 Then "Moon-_ 2" should be "invalid".........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Testing whitespace moon name" time="2.187">
+<testcase classname="Moon requirements in the browser" name="Testing whitespace moon name" time="2.043">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "    "...............................................passed
 Then "    " should be "invalid".............................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Validating moon names belong to their creator - #1.1" time="0.969">
+<testcase classname="Moon requirements in the browser" name="Validating moon names belong to their creator - #1.1" time="0.899">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 Then The planets and moons should have 'owner' ID: "1"......................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Validating moon names belong to their creator - #1.2" time="0.933">
+<testcase classname="Moon requirements in the browser" name="Validating moon names belong to their creator - #1.2" time="0.881">
 <system-out><![CDATA[
 Given User logs in using credentials: "Superman", "Iamop1938"...............passed
 Then The planets and moons should have 'owner' ID: "2"......................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Moon image formats - #1.1" time="2.408">
+<testcase classname="Moon requirements in the browser" name="Moon image formats - #1.1" time="2.307">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
-When User submits moon "JPG Moon" with image "C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\JPG-Moon.jpg"..passed
+When User submits moon "JPG Moon" with image "/images/JPG-Moon.jpg".........passed
 Then "JPG Moon" should be "valid"...........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Moon image formats - #1.2" time="3.305">
+<testcase classname="Moon requirements in the browser" name="Moon image formats - #1.2" time="2.856">
 <failure type="org.opentest4j.AssertionFailedError" message="expected: &lt;true&gt; but was: &lt;false&gt;">
 <![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:190)
-	at com.revature.systemTests.steps.PlanetSteps.checkingSubmission(PlanetSteps.java:38)
+	at com.revature.systemTests.steps.PlanetSteps.checkingSubmission(PlanetSteps.java:44)
 	at ✽."PNG Moon" should be "valid"(classpath:features/moonTests.feature:36)
 ]]>
 </failure>
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
-When User submits moon "PNG Moon" with image "C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\PNG-Moon.png"..passed
+When User submits moon "PNG Moon" with image "/images/PNG-Moon.png".........passed
 Then "PNG Moon" should be "valid"...........................................failed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Moon image formats - #1.3" time="2.182">
+<testcase classname="Moon requirements in the browser" name="Moon image formats - #1.3" time="2.09">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
-When User submits moon "GIF Moon" with image "C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\GIF-Moon.gif"..passed
+When User submits moon "GIF Moon" with image "/images/GIF-Moon.gif".........passed
 Then "GIF Moon" should be "invalid".........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Validating moon deletion - #1.1" time="3.345">
+<testcase classname="Moon requirements in the browser" name="Validating moon deletion - #1.1" time="3.315">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Test Moon"..........................................passed
@@ -118,7 +118,7 @@ When User deletes moon "Test Moon"..........................................pass
 Then Deletion of "Test Moon" should be "valid"..............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Validating moon deletion - #1.2" time="2.869">
+<testcase classname="Moon requirements in the browser" name="Validating moon deletion - #1.2" time="2.85">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits moon "Test Moon"..........................................passed
@@ -126,7 +126,7 @@ When User deletes moon "Bad Moon"...........................................pass
 Then Deletion of "Bad Moon" should be "invalid".............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Moon requirements in the browser" name="Validating moon deletion when planet is deleted" time="3.857">
+<testcase classname="Moon requirements in the browser" name="Validating moon deletion when planet is deleted" time="3.482">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Sample Planet"....................................passed
@@ -135,117 +135,117 @@ When User deletes planet "Sample Planet"....................................pass
 Then Deletion of "Sample Moon" should be "valid"............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.1" time="2.106">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.1" time="1.937">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "p"................................................passed
 Then "p" should be "valid"..................................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.2" time="2.04">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.2" time="2.276">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Planet00000000000000000000000"....................passed
 Then "Planet00000000000000000000000" should be "valid"......................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.3" time="1.163">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.3" time="1.007">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "".................................................passed
 Then "" should be "invalid".................................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.4" time="1.171">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.4" time="0.946">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Planet0000000000000000000000000"..................passed
 Then "Planet0000000000000000000000000" should be "invalid"..................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.5" time="2.195">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.5" time="1.739">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Planet_- 2".......................................passed
 Then "Planet_- 2" should be "valid".........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.6" time="1.153">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.6" time="1.271">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Planet_- 2%"......................................passed
 Then "Planet_- 2%" should be "invalid"......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.7" time="1.515">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.7" time="1.559">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Earth"............................................passed
 Then "Earth" should be "invalid"............................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.8" time="1.492">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.8" time="1.437">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Mars".............................................passed
 Then "Mars" should be "invalid".............................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.9" time="1.689">
+<testcase classname="Planet requirements in the browser" name="Planet name validation without an image - #1.9" time="1.475">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Planet_- 2".......................................passed
 Then "Planet_- 2" should be "invalid".......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Testing whitespace planet name" time="2.25">
+<testcase classname="Planet requirements in the browser" name="Testing whitespace planet name" time="1.999">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "    ".............................................passed
 Then "    " should be "invalid".............................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Validating planet names belong to their creator - #1.1" time="1.062">
+<testcase classname="Planet requirements in the browser" name="Validating planet names belong to their creator - #1.1" time="0.877">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 Then The planets and moons should have 'owner' ID: "1"......................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Validating planet names belong to their creator - #1.2" time="0.87">
+<testcase classname="Planet requirements in the browser" name="Validating planet names belong to their creator - #1.2" time="0.812">
 <system-out><![CDATA[
 Given User logs in using credentials: "Superman", "Iamop1938"...............passed
 Then The planets and moons should have 'owner' ID: "2"......................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet image formats - #1.1" time="2.083">
+<testcase classname="Planet requirements in the browser" name="Planet image formats - #1.1" time="2.049">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
-When User submits planet "JPG Planet" with image "C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\JPG-Planet.jpg"..passed
+When User submits planet "JPG Planet" with image "/images/JPG-Planet.jpg"...passed
 Then "JPG Planet" should be "valid".........................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet image formats - #1.2" time="3.01">
+<testcase classname="Planet requirements in the browser" name="Planet image formats - #1.2" time="3.301">
 <failure type="org.opentest4j.AssertionFailedError" message="expected: &lt;true&gt; but was: &lt;false&gt;">
 <![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:190)
-	at com.revature.systemTests.steps.PlanetSteps.checkingSubmission(PlanetSteps.java:38)
+	at com.revature.systemTests.steps.PlanetSteps.checkingSubmission(PlanetSteps.java:44)
 	at ✽."PNG Planet" should be "valid"(classpath:features/planetTests.feature:43)
 ]]>
 </failure>
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
-When User submits planet "PNG Planet" with image "C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\PNG-Planet.png"..passed
+When User submits planet "PNG Planet" with image "/images/PNG-Planet.png"...passed
 Then "PNG Planet" should be "valid".........................................failed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Planet image formats - #1.3" time="2.039">
+<testcase classname="Planet requirements in the browser" name="Planet image formats - #1.3" time="2.27">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
-When User submits planet "GIF Planet" with image "C:\Users\dj409\OneDrive\Desktop\cucumber-selenium\images\GIF-Planet.gif"..passed
+When User submits planet "GIF Planet" with image "/images/GIF-Planet.gif"...passed
 Then "GIF Planet" should be "invalid".......................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Validating planet deletion - #1.1" time="3.227">
+<testcase classname="Planet requirements in the browser" name="Validating planet deletion - #1.1" time="3.401">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Test Planet"......................................passed
@@ -253,7 +253,7 @@ When User deletes planet "Test Planet"......................................pass
 Then Deletion of "Test Planet" should be "valid"............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Planet requirements in the browser" name="Validating planet deletion - #1.2" time="2.753">
+<testcase classname="Planet requirements in the browser" name="Validating planet deletion - #1.2" time="2.692">
 <system-out><![CDATA[
 Given User logs in using credentials: "Batman", "Iamthenight1939"...........passed
 When User submits planet "Test Planet"......................................passed
@@ -261,28 +261,28 @@ When User deletes planet "Bad Planet".......................................pass
 Then Deletion of "Bad Planet" should be "invalid"...........................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username uniqueness - #1.1" time="0.869">
+<testcase classname="User Registration" name="Validate username uniqueness - #1.1" time="0.825">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "username01", "Password01"..........passed
 Then Username validation should be: "valid".................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username uniqueness - #1.2" time="2.706">
+<testcase classname="User Registration" name="Validate username uniqueness - #1.2" time="3.086">
 <failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for alert to be present
 (tried for 2 seconds with 500 milliseconds interval)
 Build info: version: '4.54.0', revision: 'f37502c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49771}, goog:processID: 4492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49771/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c96063ebb7099ca0a3592cac0af4bb4f">
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.112, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54623}, goog:processID: 31784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54623/devtoo..., se:cdpVersion: 159.0.8154.112, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f089029f90957710ff26b656066e05a">
 <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for alert to be present
 (tried for 2 seconds with 500 milliseconds interval)
 Build info: version: '4.54.0', revision: 'f37502c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49771}, goog:processID: 4492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49771/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c96063ebb7099ca0a3592cac0af4bb4f
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.112, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54623}, goog:processID: 31784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54623/devtoo..., se:cdpVersion: 159.0.8154.112, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f089029f90957710ff26b656066e05a
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
 	at com.revature.systemTests.pom.Registration.getAlertText(Registration.java:55)
@@ -296,21 +296,21 @@ When A user registers with credentials: "Batman", "Password02"..............pass
 Then Username validation should be: "invalid"...............................failed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username uniqueness - #1.3" time="4.182">
+<testcase classname="User Registration" name="Validate username uniqueness - #1.3" time="3.196">
 <failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for alert to be present
 (tried for 2 seconds with 500 milliseconds interval)
 Build info: version: '4.54.0', revision: 'f37502c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49771}, goog:processID: 4492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49771/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c96063ebb7099ca0a3592cac0af4bb4f">
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.112, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54623}, goog:processID: 31784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54623/devtoo..., se:cdpVersion: 159.0.8154.112, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f089029f90957710ff26b656066e05a">
 <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for alert to be present
 (tried for 2 seconds with 500 milliseconds interval)
 Build info: version: '4.54.0', revision: 'f37502c'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49771}, goog:processID: 4492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49771/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c96063ebb7099ca0a3592cac0af4bb4f
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.112, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\dj409\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54623}, goog:processID: 31784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54623/devtoo..., se:cdpVersion: 159.0.8154.112, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f089029f90957710ff26b656066e05a
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
 	at com.revature.systemTests.pom.Registration.getAlertText(Registration.java:55)
@@ -324,161 +324,161 @@ When A user registers with credentials: "Superman", "Password22"............pass
 Then Username validation should be: "invalid"...............................failed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username length - #1.1" time="0.911">
+<testcase classname="User Registration" name="Validate username length - #1.1" time="0.803">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "Ab3_-", "Password03"...............passed
 Then Username validation should be: "valid".................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username length - #1.2" time="0.955">
+<testcase classname="User Registration" name="Validate username length - #1.2" time="0.906">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "Ab3_-0000000000000000000000000", "Password04"..passed
 Then Username validation should be: "valid".................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username length - #1.3" time="0.507">
+<testcase classname="User Registration" name="Validate username length - #1.3" time="0.329">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "Ab3_", "Password05"................passed
 Then Username validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username length - #1.4" time="0.414">
+<testcase classname="User Registration" name="Validate username length - #1.4" time="0.315">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "Ab3_-000000000000000000000000000", "Password06"..passed
 Then Username validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password length - #1.1" time="0.904">
+<testcase classname="User Registration" name="Validate password length - #1.1" time="0.78">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User1", "Pass0"....................passed
 Then Password validation should be: "valid".................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password length - #1.2" time="0.817">
+<testcase classname="User Registration" name="Validate password length - #1.2" time="0.847">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User2", "Password-_00000000000000000000"..passed
 Then Password validation should be: "valid".................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password length - #1.3" time="0.381">
+<testcase classname="User Registration" name="Validate password length - #1.3" time="0.276">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User3", "Pas0".....................passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password length - #1.4" time="0.407">
+<testcase classname="User Registration" name="Validate password length - #1.4" time="0.257">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User4", "Password00000000000000000000000"..passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username starts with a letter - #1.1" time="0.422">
+<testcase classname="User Registration" name="Validate username starts with a letter - #1.1" time="0.264">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "_InvalidUsername", "Password07"....passed
 Then Username validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate username starts with a letter - #1.2" time="0.383">
+<testcase classname="User Registration" name="Validate username starts with a letter - #1.2" time="0.267">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "1InvalidUsername", "Password08"....passed
 Then Username validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password starts with a letter - #1.1" time="0.365">
+<testcase classname="User Registration" name="Validate password starts with a letter - #1.1" time="0.286">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User5", "_password"................passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password starts with a letter - #1.2" time="0.374">
+<testcase classname="User Registration" name="Validate password starts with a letter - #1.2" time="0.274">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User6", "1password"................passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate invalid username characters - #1.1" time="0.404">
+<testcase classname="User Registration" name="Validate invalid username characters - #1.1" time="0.278">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "Username%", "Password09"...........passed
 Then Username validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate invalid username characters - #1.2" time="0.381">
+<testcase classname="User Registration" name="Validate invalid username characters - #1.2" time="0.263">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User Name", "Password10"...........passed
 Then Username validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password requirements - #1.1" time="0.365">
+<testcase classname="User Registration" name="Validate password requirements - #1.1" time="0.263">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User7", "Password-_0%".............passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password requirements - #1.2" time="0.393">
+<testcase classname="User Registration" name="Validate password requirements - #1.2" time="0.275">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User8", "Password".................passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password requirements - #1.3" time="0.342">
+<testcase classname="User Registration" name="Validate password requirements - #1.3" time="0.286">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User9", "PASSW0RD".................passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password requirements - #1.4" time="0.315">
+<testcase classname="User Registration" name="Validate password requirements - #1.4" time="0.331">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User10", "passw0rd"................passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="User Registration" name="Validate password requirements - #1.5" time="0.296">
+<testcase classname="User Registration" name="Validate password requirements - #1.5" time="0.303">
 <system-out><![CDATA[
 Given The navigates to the registration page................................passed
 When A user registers with credentials: "User11", "Pass Word100"............passed
 Then Password validation should be: "invalid"...............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Passwords should never be visible in plain text - #1.1" time="2.778">
+<testcase classname="Security Tests" name="Passwords should never be visible in plain text - #1.1" time="4.918">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Batman", "Iamthenight1939".........passed
 Then The password should not be visible in the DOM: "Iamthenight1939".......passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Users should not see another user's resources - #1.1" time="0.404">
+<testcase classname="Security Tests" name="Users should not see another user's resources - #1.1" time="0.395">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Batman", "Iamthenight1939".........passed
 Then Other user resources should not be visible: "Mars".....................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Users should not see another user's resources - #1.2" time="0.419">
+<testcase classname="Security Tests" name="Users should not see another user's resources - #1.2" time="0.341">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Superman", "Iamop1938".............passed
 Then Other user resources should not be visible: "Earth"....................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Users should not be able to delete another user's resources" time="0.668">
+<testcase classname="Security Tests" name="Users should not be able to delete another user's resources" time="0.631">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Batman", "Iamthenight1939".........passed
@@ -486,14 +486,201 @@ When User deletes planet "Mars".............................................pass
 Then Deletion of "Mars" should be "invalid".................................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Accessing Planetarium home page without logging in" time="0.114">
+<testcase classname="Security Tests" name="Accessing Planetarium home page without logging in" time="3.577">
+<failure type="org.opentest4j.MultipleFailuresError" message="Grouped Assertions (2 failures)
+	org.opentest4j.AssertionFailedError: expected: &lt;Planetarium Login&gt; but was: &lt;&gt;
+	org.opentest4j.AssertionFailedError: expected: &lt;true&gt; but was: &lt;false&gt;">
+<![CDATA[org.opentest4j.MultipleFailuresError: Grouped Assertions (2 failures)
+	org.opentest4j.AssertionFailedError: expected: <Planetarium Login> but was: <>
+	org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:3065)
+	at com.revature.systemTests.steps.SecuritySteps.login_page_should_be_displayed(SecuritySteps.java:46)
+	at ✽.Login page should be displayed(classpath:features/securityTests.feature:34)
+	Suppressed: org.opentest4j.AssertionFailedError: expected: <Planetarium Login> but was: <>
+		at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:3065)
+		at com.revature.systemTests.steps.SecuritySteps.login_page_should_be_displayed(SecuritySteps.java:46)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at io.cucumber.java.Invoker.doInvoke(Invoker.java:72)
+		at io.cucumber.java.Invoker.invoke(Invoker.java:25)
+		at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:48)
+		at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+		at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:68)
+		at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+		at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+		at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:81)
+		at io.cucumber.core.runner.TestStep.run(TestStep.java:53)
+		at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:56)
+		at io.cucumber.core.runner.TestCase.run(TestCase.java:92)
+		at io.cucumber.core.runner.Runner.runPickle(Runner.java:91)
+		at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:120)
+		at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$8(CucumberExecutionContext.java:149)
+		at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:24)
+		at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:149)
+		at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:117)
+		at io.cucumber.junit.platform.engine.CucumberTestDescriptor$PickleDescriptor.execute(CucumberTestDescriptor.java:308)
+		at io.cucumber.junit.platform.engine.CucumberTestDescriptor$PickleDescriptor.execute(CucumberTestDescriptor.java:249)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+		at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+		at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+		at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+		at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+		at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+		at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+		at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+		at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+		at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+		at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:256)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:228)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:189)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:109)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90)
+		at org.junit.platform.suite.engine.SuiteLauncher.execute(SuiteLauncher.java:65)
+		at org.junit.platform.suite.engine.SuiteTestDescriptor.executeTests(SuiteTestDescriptor.java:212)
+		at org.junit.platform.suite.engine.SuiteTestDescriptor.execute(SuiteTestDescriptor.java:178)
+		at org.junit.platform.suite.engine.SuiteTestEngine.execute(SuiteTestEngine.java:80)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:256)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:228)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:189)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:109)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:168)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:137)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:126)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:100)
+		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:57)
+		at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$0(InterceptingLauncher.java:46)
+		at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+		at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:45)
+		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:57)
+		at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+		at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+		at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+		at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+		at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+	Suppressed: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+		at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:3065)
+		at com.revature.systemTests.steps.SecuritySteps.login_page_should_be_displayed(SecuritySteps.java:46)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at io.cucumber.java.Invoker.doInvoke(Invoker.java:72)
+		at io.cucumber.java.Invoker.invoke(Invoker.java:25)
+		at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:48)
+		at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+		at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:68)
+		at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+		at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+		at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:81)
+		at io.cucumber.core.runner.TestStep.run(TestStep.java:53)
+		at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:56)
+		at io.cucumber.core.runner.TestCase.run(TestCase.java:92)
+		at io.cucumber.core.runner.Runner.runPickle(Runner.java:91)
+		at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:120)
+		at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$8(CucumberExecutionContext.java:149)
+		at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:24)
+		at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:149)
+		at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:117)
+		at io.cucumber.junit.platform.engine.CucumberTestDescriptor$PickleDescriptor.execute(CucumberTestDescriptor.java:308)
+		at io.cucumber.junit.platform.engine.CucumberTestDescriptor$PickleDescriptor.execute(CucumberTestDescriptor.java:249)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+		at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+		at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+		at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+		at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+		at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+		at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+		at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:139)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+		at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+		at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+		at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+		at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+		at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:256)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:228)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:189)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:109)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90)
+		at org.junit.platform.suite.engine.SuiteLauncher.execute(SuiteLauncher.java:65)
+		at org.junit.platform.suite.engine.SuiteTestDescriptor.executeTests(SuiteTestDescriptor.java:212)
+		at org.junit.platform.suite.engine.SuiteTestDescriptor.execute(SuiteTestDescriptor.java:178)
+		at org.junit.platform.suite.engine.SuiteTestEngine.execute(SuiteTestEngine.java:80)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:256)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:228)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:189)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:109)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:168)
+		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:137)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:126)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:100)
+		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:57)
+		at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$0(InterceptingLauncher.java:46)
+		at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+		at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:45)
+		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:57)
+		at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+		at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+		at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+		at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+		at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+</failure>
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user attempts to access planetarium without logging in.............passed
-Then Login page should be displayed.........................................passed
+Then Login page should be displayed.........................................failed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Refreshing while still logged in" time="0.284">
+<testcase classname="Security Tests" name="Refreshing while still logged in" time="0.314">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Batman", "Iamthenight1939".........passed
@@ -501,7 +688,7 @@ When User refreshes page....................................................pass
 Then Homepage and content should be displayed with username: "Batman".......passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Opening new tab while still logged in" time="4.167">
+<testcase classname="Security Tests" name="Opening new tab while still logged in" time="3.183">
 <failure type="org.opentest4j.MultipleFailuresError" message="Asserting both page and content are displayed (1 failure)
 	org.opentest4j.AssertionFailedError: expected: &lt;true&gt; but was: &lt;false&gt;">
 <![CDATA[org.opentest4j.MultipleFailuresError: Asserting both page and content are displayed (1 failure)
@@ -584,19 +771,20 @@ Then Homepage and content should be displayed with username: "Batman".......pass
 		at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
 		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:137)
 		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:126)
-		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:71)
-		at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:66)
+		at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:100)
+		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:57)
+		at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$0(InterceptingLauncher.java:46)
 		at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
-		at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:65)
-		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:71)
-		at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:94)
-		at com.intellij.junit6.JUnit6TestRunnerHelper.execute(JUnit6TestRunnerHelper.java:69)
-		at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:70)
-		at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
-		at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
-		at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
-		at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:226)
-		at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:62)
+		at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:45)
+		at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:57)
+		at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+		at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+		at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+		at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+		at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+		at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 ]]>
 </failure>
 <system-out><![CDATA[
@@ -606,14 +794,14 @@ When User opens new tab.....................................................pass
 Then Homepage and content should be displayed with username: "Batman".......failed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Attempting to login with incorrect credentials - #1.1" time="0.767">
+<testcase classname="Security Tests" name="Attempting to login with incorrect credentials - #1.1" time="0.719">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Matban", "Iamthenight1939".........passed
 Then The user should still be on the login page.............................passed
 ]]></system-out>
 </testcase>
-<testcase classname="Security Tests" name="Attempting to login with incorrect credentials - #1.2" time="0.775">
+<testcase classname="Security Tests" name="Attempting to login with incorrect credentials - #1.2" time="0.77">
 <system-out><![CDATA[
 Given The user is on the login page.........................................passed
 When The user logs in with credentials: "Batman", "Iamthekite1939"..........passed

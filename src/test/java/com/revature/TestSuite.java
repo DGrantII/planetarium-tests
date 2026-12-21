@@ -5,7 +5,6 @@ import com.revature.repositoryTests.*;
 import com.revature.apiTests.*;
 import com.revature.serviceTests.*;
 
-import com.revature.systemTests.TestRunner;
 import org.junit.platform.suite.api.SelectClasses;
 import org.junit.platform.suite.api.Suite;
 
@@ -21,9 +20,7 @@ import org.junit.platform.suite.api.Suite;
 
         UserAPITests.class,
         MoonAPITests.class,
-        PlanetAPITests.class,
-
-        TestRunner.class
+        PlanetAPITests.class
 })
 public class TestSuite {
 }
