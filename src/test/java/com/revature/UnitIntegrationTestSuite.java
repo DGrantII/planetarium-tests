@@ -22,5 +22,5 @@ import org.junit.platform.suite.api.Suite;
         MoonAPITests.class,
         PlanetAPITests.class
 })
-public class TestSuite {
+public class UnitIntegrationTestSuite {
 }
