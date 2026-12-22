@@ -75,10 +75,16 @@ Run all test suites:
 mvn test
 ```
 
-Run only repository, service, and API tests:
+Run only repository and service tests:
 
 ```bash
 mvn -Dtest=UnitIntegrationTestSuite test
+```
+
+Run only REST API tests:
+
+```bash
+mvn -Dtest=APITestSuite test
 ```
 
 Run only the Cucumber/Selenium browser tests:

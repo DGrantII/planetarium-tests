@@ -1,6 +1,7 @@
 package com.revature.systemTests.hooks;
 
 import com.revature.systemTests.pom.PageObjectManager;
+import com.revature.utility.ApplicationLifecycle;
 import io.cucumber.java.*;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
@@ -24,8 +25,7 @@ public class Hooks {
     public static int screenshotCount;
     public static String currentScenario;
 
-    @BeforeAll
-    public static void setup() {
+    private static void setupDriver() {
         driver = new ChromeDriver();
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(20));
         driver.manage().window().maximize();
@@ -34,8 +34,7 @@ public class Hooks {
         pages = new PageObjectManager(driver);
     }
 
-    @BeforeAll
-    public static void resetDatabase() {
+    private static void resetDatabase() {
         try {
             HttpClient client = HttpClient.newHttpClient();
             HttpRequest request = HttpRequest.newBuilder()
@@ -59,8 +58,19 @@ public class Hooks {
         }
     }
 
-    @AfterAll
-    public static void tearDown() {
+    @BeforeAll
+    public static void setup() {
+        try {
+            ApplicationLifecycle.start();
+            ApplicationLifecycle.waitUntilReady();
+            resetDatabase();
+            setupDriver();
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    private static void quitDriver() {
         try {
             if (driver != null) {
                 driver.quit();
@@ -69,6 +79,12 @@ public class Hooks {
             pages = null;
             driver = null;
         }
+    }
+
+    @AfterAll
+    public static void teardown() {
+        quitDriver();
+        ApplicationLifecycle.stop();
     }
 
     @Before

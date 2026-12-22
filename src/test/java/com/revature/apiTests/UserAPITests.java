@@ -14,17 +14,7 @@ import org.junit.jupiter.params.provider.CsvSource;
 import static io.restassured.RestAssured.*;
 import static org.hamcrest.Matchers.*;
 
-public class UserAPITests {
-
-    @BeforeAll
-    public static void setup() {
-        RestAssured.baseURI = "http://localhost:8080";
-    }
-
-    @BeforeEach
-    public void resetDB() throws Exception {
-        Utility.resetTestDatabase();
-    }
+public class UserAPITests  extends APISuite {
 
     // Login Endpoint testing (TE-86)-----------------------------------------------------------------------------------
     @Test

@@ -16,21 +16,9 @@ import java.io.IOException;
 import static io.restassured.RestAssured.*;
 import static org.hamcrest.Matchers.*;
 
-public class PlanetAPITests {
+public class PlanetAPITests extends APISuite {
     private String sessionCookie;
     private int userId = 0;
-
-    // Setting the Base URI
-    @BeforeAll
-    public static void setup() {
-        RestAssured.baseURI = "http://localhost:8080";
-    }
-
-    // Resetting the database
-    @BeforeEach
-    public void resetDB() throws Exception {
-        Utility.resetTestDatabase();
-    }
 
     // Logging out and clearing cookies and user info
     @AfterEach
