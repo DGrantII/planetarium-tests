@@ -1,4 +1,4 @@
-# cucumber-selenium
+# planetarium-tests
 
 Java test automation project for the Planetarium web application. It combines
 Maven, JUnit, Cucumber, Selenium, REST Assured, and Mockito to cover repository,
